@@ -11,8 +11,9 @@ For questions, please contact: Meng Gao (meng.gao@nasa.gov)
 
 ## Rendered pdf and web preview:
 
-- **PDF:** [FastMAPOL ATBD (PDF)](https://oceandata.sci.gsfc.nasa.gov/fileshare/meng_gao/pace/atbd/FastMAPOL-Algorithm-Theoretical-Basis-Document.pdf)
-- **Web:** [FastMAPOL ATBD (Web)](https://fastmapol.github.io/mapol-doc/)
+- **PDF:** [FastMAPOL ATBD: OBDAAC Release (v0.4)](https://oceandata.sci.gsfc.nasa.gov/files/atbd/atbd-obdaac-aerosol-ocean-land-FastMAPOL.pdf)
+- **PDF:** [FastMAPOL ATBD: newest develop version](https://oceandata.sci.gsfc.nasa.gov/fileshare/meng_gao/pace/atbd/FastMAPOL-Algorithm-Theoretical-Basis-Document.pdf)
+- **Web:** [FastMAPOL ATBD: newest develop version](https://fastmapol.github.io/mapol-doc/)
 
 ---
 

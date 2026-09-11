@@ -6,8 +6,16 @@ FastMAPOL retrieves aerosol, ocean, and land surface properties from multi-angle
 
 The following chapters provide information on data access through NASA Earthdata and product release notes. These are followed by **FastMAPOL at a Glance**, which provides a high-level overview of the algorithm. The algorithm overview, data product format, and validation results are then summarized in the subsequent chapters. More detailed technical descriptions of the algorithm and its underlying methodology are provided in the second part of this document.
 
-A web version of this document is available at [{{< meta atbd-website.name >}}]({{< meta atbd-website.url >}}) and may provide more timely updates. Both the web content and the link location are subject to change. Please contact the authors for the latest information.
+The FastMAPOL ATBD is available in both PDF and web formats. The development versions may contain more recent updates than the official OB.DAAC release. Development content and URLs are subject to change; please contact the authors for the latest information.
 
+Available versions are listed below:
+
+* **PDF — OB.DAAC release (v0.4):** [FastMAPOL Algorithm Theoretical Basis Document](https://oceandata.sci.gsfc.nasa.gov/files/atbd/atbd-obdaac-aerosol-ocean-land-FastMAPOL.pdf)
+* **PDF — Latest development version:** [FastMAPOL Algorithm Theoretical Basis Document](https://oceandata.sci.gsfc.nasa.gov/fileshare/meng_gao/pace/atbd/FastMAPOL-Algorithm-Theoretical-Basis-Document.pdf)
+* **Web — Latest development version:** [FastMAPOL Algorithm Theoretical Basis Document](https://fastmapol.github.io/mapol-doc/)
+
+
+  
 ## Document Information {.unnumbered .unlisted}
 
 | | |
