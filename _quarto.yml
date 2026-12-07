@@ -99,6 +99,7 @@ book:
     - chapters/fastmapol_aerosol_shape.md
     - chapters/fastmapol_aerosol_math.md
     - chapters/fastmapol_aerosol_inversion.md
+    - chapters/fastmapol_aerosol_lidar.md
     - chapters/fastmapol_model_ocean.md
     - chapters/fastmapol_ocean_color.md
     - chapters/fastmapol_model_land_summary.md
